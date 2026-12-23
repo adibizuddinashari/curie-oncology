@@ -1743,10 +1743,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   max-width: 880px;
 }
 
-.max-w-\[900px\]{
-  max-width: 900px;
-}
-
 .max-w-\[917px\]{
   max-width: 917px;
 }
@@ -2255,10 +2251,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .bg-white\/95{
   background-color: rgb(255 255 255 / 0.95);
-}
-
-.bg-\[linear-gradient\(180deg\2c \#86C39D_0\%\2c rgba\(134\2c 195\2c 157\2c 0\)_28\%\)\]{
-  background-image: linear-gradient(180deg,#86C39D 0%,rgba(134,195,157,0) 28%);
 }
 
 .bg-gradient-to-t{
@@ -3305,25 +3297,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     font-size: 96px;
   }
 
-  .sm\:text-xl{
-    font-size: 1.375rem;
-    line-height: 2rem;
-  }
-
   .sm\:\!leading-\[56px\]{
     line-height: 56px !important;
   }
 
-  .sm\:\!leading-\[60px\]{
-    line-height: 60px !important;
-  }
-
   .sm\:leading-8{
     line-height: 2rem;
-  }
-
-  .sm\:leading-9{
-    line-height: 2.25rem;
   }
 
   .sm\:leading-\[33px\]{
@@ -3537,10 +3516,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
   .lg\:whitespace-nowrap{
     white-space: nowrap;
-  }
-
-  .lg\:bg-\[linear-gradient\(90deg\2c \#86C39D_0\%\2c rgba\(134\2c 195\2c 157\2c 0\.45\)_9\%\2c rgba\(134\2c 195\2c 157\2c 0\)_26\%\)\]{
-    background-image: linear-gradient(90deg,#86C39D 0%,rgba(134,195,157,0.45) 9%,rgba(134,195,157,0) 26%);
   }
 
   .lg\:px-11{
