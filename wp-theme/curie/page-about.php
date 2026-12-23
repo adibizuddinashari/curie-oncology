@@ -54,11 +54,11 @@ get_header();
   </div>
 </section>
 
-<!-- 4.4 Malaysia centre and facilities. Eyebrow + heading white per client (Paper, 23 Dec) -->
+<!-- 4.4 Malaysia centre and facilities -->
 <section class="bg-warm px-6 py-[104px]">
   <div class="mx-auto flex max-w-[1144px] flex-col gap-12">
     <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end lg:gap-20" data-reveal>
-      <div class="flex flex-col gap-3.5"><p class="section-eyebrow !text-white">Bangsar South, Kuala Lumpur</p><h2 class="section-title !text-white">Our Malaysia centre and facilities</h2></div>
+      <div class="flex flex-col gap-3.5"><p class="section-eyebrow">Bangsar South, Kuala Lumpur</p><h2 class="section-title">Our Malaysia centre and facilities</h2></div>
     </div>
     <div class="grid grid-cols-1 gap-6 md:grid-cols-[1.4fr_1fr]" data-reveal>
       <div class="h-[280px] rounded-[20px] bg-cover bg-center md:h-[380px]" style="background-image: url('<?php echo CURIE_ASSETS; ?>/img/clinic/reception-desk.webp');" role="img" aria-label="Reception"></div>
