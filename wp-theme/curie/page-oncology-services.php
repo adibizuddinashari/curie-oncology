@@ -16,7 +16,7 @@ get_header();
 <section id="services" class="bg-white py-24">
   <div class="mx-auto max-w-[1200px] px-6">
     <div class="mx-auto max-w-2xl text-center" data-reveal>
-      <h2 class="text-3xl text-moss sm:text-4xl">Oncology Services</h2>
+      <h2 class="text-3xl text-[#87C39E] sm:text-4xl">Oncology Services</h2>
       <p class="mt-4 text-base leading-relaxed17 text-body">Our clinical and diagnostic capabilities, delivered by a multi-disciplinary team.</p>
     </div>
 
@@ -58,7 +58,7 @@ get_header();
         <p class="pt-1.5 text-base leading-relaxed17 text-body">Clinical Trials with novel targeted agents, immunotherapy and antibody-drug conjugates</p>
       </li>
       <li class="flex gap-4" data-reveal>
-        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-warm text-sm font-medium text-honey-text">10</span>
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-frost text-sm font-medium text-forest">10</span>
         <p class="pt-1.5 text-base leading-relaxed17 text-body">Cancer Screening Services</p>
       </li>
     </ol>

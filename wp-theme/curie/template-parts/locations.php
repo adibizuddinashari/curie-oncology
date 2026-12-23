@@ -20,7 +20,7 @@ foreach ( curie_locations() as $i => $location ) :
         <div class="flex flex-1 flex-col gap-[22px] px-6 pb-10 pt-9 sm:px-10">
           <div class="flex flex-col gap-2">
             <p class="section-eyebrow"><?php echo esc_html( curie_field( 'eyebrow', $id ) ); ?></p>
-            <h3 class="text-[24px] leading-9 tracking-[0.06em] sm:text-2xl"><?php echo esc_html( $name ); ?></h3>
+            <h3 class="text-[24px] leading-8 tracking-[0.06em] sm:text-[26px]"><?php echo esc_html( $name ); ?></h3>
           </div>
           <ul class="flex flex-1 flex-col gap-4 text-[17px] leading-7 tracking-[0.03em]">
             <li class="flex gap-3.5"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-frost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F5C46" stroke-width="2"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><?php echo esc_html( curie_field( 'address', $id ) ); ?></li>
@@ -50,7 +50,7 @@ foreach ( curie_locations() as $i => $location ) :
           </ul>
           <div class="flex flex-wrap gap-3">
 <?php if ( curie_field( 'map_url', $id ) ) : ?>
-            <a href="<?php echo esc_url( curie_field( 'map_url', $id ) ); ?>" target="_blank" rel="noopener" class="btn-primary">Get direction</a>
+            <a href="<?php echo esc_url( curie_field( 'map_url', $id ) ); ?>" target="_blank" rel="noopener" class="btn-dark">Get direction</a>
 <?php endif; ?>
 <?php if ( $phone ) : ?>
             <a href="<?php echo esc_attr( curie_tel( $phone ) ); ?>" class="btn-secondary" data-contact-clinic>Contact clinic</a>

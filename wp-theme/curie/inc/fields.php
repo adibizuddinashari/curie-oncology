@@ -200,10 +200,8 @@ add_action(
 					),
 
 					curie_tab( $d, 'Photos' ),
-					curie_f( $d, 'photo_portrait', 'image', 'Portrait (homepage & booking)', array( 'return_format' => 'array', 'preview_size' => 'medium', 'required' => 1, 'instructions' => 'Head-and-shoulders photo, at least 600px wide.' ) ),
+					curie_f( $d, 'photo_portrait', 'image', 'Portrait (profile page, homepage & booking)', array( 'return_format' => 'array', 'preview_size' => 'medium', 'required' => 1, 'instructions' => 'Upright photo with the background (about 3:4), at least 1000px wide. Shown large with rounded corners at the top of the profile page.' ) ),
 					curie_f( $d, 'photo_card', 'image', 'Card photo (Our Doctors page)', array( 'return_format' => 'array', 'preview_size' => 'medium', 'instructions' => 'Portrait photo, at least 640px wide, face in the upper third. Falls back to the portrait.' ) ),
-					curie_f( $d, 'photo_cutout', 'image', 'Profile cut-out', array( 'return_format' => 'array', 'preview_size' => 'medium', 'mime_types' => 'png,webp', 'instructions' => 'Transparent PNG of the doctor (background removed) for the top of the profile page.' ) ),
-					curie_f( $d, 'cutout_flip', 'true_false', 'Mirror the cut-out', array( 'ui' => 1, 'instructions' => 'Turn on if the doctor faces right in the photo, so they face the text.' ) ),
 					curie_f( $d, 'photo_focus_x', 'range', 'Photo focus, left ↔ right', array( 'min' => 0, 'max' => 100, 'default_value' => 50, 'append' => '%', 'instructions' => 'Move the crop so the face is centred on the cards.' ) ),
 					curie_f( $d, 'photo_focus_y', 'range', 'Photo focus, top ↕ bottom', array( 'min' => 0, 'max' => 100, 'default_value' => 20, 'append' => '%' ) ),
 					curie_f( $d, 'photo_zoom', 'range', 'Photo zoom', array( 'min' => 100, 'max' => 250, 'default_value' => 100, 'append' => '%' ) ),

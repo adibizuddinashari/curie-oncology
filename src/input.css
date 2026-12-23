@@ -24,7 +24,7 @@
   }
   /* Brand guidelines: headings are TT Norms Pro, regular weight, uppercase, tracked */
   h1, h2, h3, h4 {
-    @apply font-sans font-normal uppercase text-forest;
+    @apply font-sans font-normal uppercase text-[#87C39E];
     letter-spacing: 0.08em;
     line-height: 1.3;
   }
@@ -47,8 +47,14 @@
 }
 
 @layer components {
+  /* Spring green revision (Paper, 21 Dec): primary actions are Curie Green with white text */
   .btn-primary {
-    @apply inline-flex h-[46px] items-center justify-center gap-2 rounded-full bg-forest px-6 text-[15px] font-medium uppercase tracking-body text-white shadow-card transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:bg-moss active:translate-y-0;
+    @apply inline-flex h-[46px] items-center justify-center gap-2 rounded-full bg-[#87C39E] px-6 text-[15px] font-medium uppercase tracking-body text-white transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:bg-eucalyptus active:translate-y-0;
+    box-shadow: 0 2px 6px -1px rgba(23, 51, 37, 0.18), 0 10px 22px -10px rgba(47, 92, 70, 0.45);
+  }
+  /* Black pill (Paper: Get direction, Book consultation) */
+  .btn-dark {
+    @apply inline-flex h-[46px] items-center justify-center gap-2 rounded-full bg-black px-6 text-[15px] font-medium uppercase tracking-body text-white transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:bg-moss active:translate-y-0;
   }
   .btn-secondary {
     @apply inline-flex h-[46px] items-center justify-center gap-2 rounded-full border-[1.5px] border-seafoam bg-white px-6 text-[15px] font-medium uppercase tracking-body text-forest transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:border-forest active:translate-y-0;
@@ -57,36 +63,22 @@
     @apply text-xs font-medium uppercase tracking-label text-eucalyptus-text;
   }
   .section-title {
-    @apply text-[32px] leading-[42px] uppercase tracking-heading text-forest;
+    @apply text-[32px] leading-[42px] uppercase tracking-heading text-[#87C39E];
   }
   .body-copy {
     @apply text-base leading-[31px] tracking-body text-body;
   }
-  /* Full-bleed page hero (Curie Singapore approach): photo + forest overlay + centred title */
+  /* Full-bleed page hero (Paper, Spring green revision 21 Dec): photo with a dark-moss multiply
+     blend (#173325 at 40%) and a white centred title */
   .page-hero {
-    @apply relative flex h-[340px] items-center justify-center bg-cover bg-center px-6 sm:h-[420px] lg:h-[500px];
+    @apply relative isolate flex h-[340px] items-center justify-center bg-cover bg-center px-6 sm:h-[420px] lg:h-[500px];
   }
   .page-hero::before {
     content: "";
     position: absolute;
     inset: 0;
-    /* White faded wash (Paper page B): light at the top, near-solid white where the hero meets the page */
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.5) 55%, rgba(255, 255, 255, 0.97) 100%);
-  }
-  .page-hero--warm::before {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.5) 55%, rgba(247, 244, 239, 0.97) 100%);
-  }
-  /* Doctors hero (Paper): clear at the top, fading to solid white at the bottom */
-  .page-hero--fade-bottom::before {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 6%, #fff 98%);
-  }
-  /* Resource Centre hero (Paper, 24 Nov): the visible slice of Paper's box gradient, 21% to 87% white */
-  .page-hero--fade-low::before {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.21) 0%, rgba(255, 255, 255, 0.87) 100%);
-  }
-  /* Contact hero (Paper, 24 Nov): visible slice of Paper's box gradient, 43% to 88% white */
-  .page-hero--contact::before {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.43) 0%, rgba(255, 255, 255, 0.88) 100%);
+    background: rgba(23, 51, 37, 0.4);
+    mix-blend-mode: multiply;
   }
 
   /* Home hero intro: photo layer under the white wash and headline. Fades up from white while
@@ -113,7 +105,7 @@
   }
 
   .page-hero h1 {
-    @apply relative text-center text-[34px] leading-[44px] text-moss sm:text-[48px] sm:leading-[60px];
+    @apply relative text-center text-[34px] font-medium leading-[44px] text-white sm:text-[48px] sm:leading-[56px];
   }
   /* Doctor cards (Paper "Meet Our Doctors": 320×420, photo 300 + name panel 120). Each photo's crop
      comes from Paper as percentage offsets on .doctor-card__img, so the framing holds at any width. */

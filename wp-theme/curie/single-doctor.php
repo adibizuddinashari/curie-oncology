@@ -43,18 +43,18 @@ $pin_14     = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" strok
   </div>
 </div>
 
-<!-- Profile hero: doctor block (client sample layout) -->
+<!-- Profile hero: doctor block. Paper (21 Dec): rounded portrait photo on the right (the Portrait field), extending 56px below the info card -->
 <section class="bg-white px-6 pb-14 pt-8 lg:pb-20 lg:pt-10">
-  <div class="relative mx-auto flex max-w-[1144px] flex-col lg:min-h-[640px] lg:flex-row lg:items-center">
-<?php $cutout = curie_image_url( curie_field( 'photo_cutout', $id ), 'full' ); ?>
-<?php if ( $cutout ) : ?>
-    <div class="flex justify-center lg:absolute lg:inset-y-0 lg:right-0 lg:w-[520px] lg:items-end" data-intro-fade>
-      <img src="<?php echo esc_url( $cutout ); ?>" alt="<?php echo esc_attr( $name ); ?>" class="<?php echo curie_field( 'cutout_flip', $id ) ? '-scale-x-100 ' : ''; ?>h-[340px] w-auto object-contain object-bottom sm:h-[440px] lg:h-full" />
+  <div class="relative mx-auto flex max-w-[1144px] flex-col lg:min-h-[640px] lg:flex-row lg:items-center lg:pb-14">
+<?php $portrait = curie_image_url( curie_field( 'photo_portrait', $id ), 'full' ); ?>
+<?php if ( $portrait ) : ?>
+    <div class="flex justify-center lg:absolute lg:inset-y-0 lg:right-0 lg:w-[512px]" data-intro-fade>
+      <img src="<?php echo esc_url( $portrait ); ?>" alt="<?php echo esc_attr( $name ); ?>" class="aspect-[4/5] w-full max-w-[420px] rounded-[20px] object-cover object-top lg:aspect-auto lg:h-full lg:max-w-none" />
     </div>
 <?php endif; ?>
     <div class="relative z-10 flex w-full flex-col gap-5 pt-6 sm:px-11 sm:py-10 lg:w-[640px] lg:pt-10" data-intro>
       <div class="flex flex-col gap-2">
-        <h1 class="text-[36px] font-medium normal-case leading-[44px] tracking-[-0.01em] text-forest sm:text-[44px] sm:leading-[50px]"><?php echo esc_html( $name ); ?></h1>
+        <h1 class="text-[36px] font-medium normal-case leading-[44px] tracking-[-0.01em] text-[#87C39E] sm:text-[44px] sm:leading-[50px]"><?php echo esc_html( $name ); ?></h1>
         <p class="text-[17px] leading-[25px] tracking-[0.02em]"><?php echo esc_html( curie_field( 'title_line', $id ) ?: $role ); ?></p>
       </div>
 <?php if ( curie_field( 'summary', $id ) ) : ?>
@@ -82,7 +82,7 @@ endif;
         <div class="flex gap-3 sm:col-span-2"><span class="flex h-[34px] w-[34px] shrink-0 items-center justify-center rounded-full bg-frost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F5C46" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.7 5.8 3.7 9s-1.2 6.2-3.7 9c-2.5-2.8-3.7-5.8-3.7-9S9.5 5.8 12 3Z"/></svg></span><div><p class="text-[15px] font-bold leading-[21px] text-moss">Languages</p><p class="text-[15px] leading-[22px]"><?php echo esc_html( curie_field( 'languages', $id ) ); ?></p></div></div>
       </div>
       <div class="flex flex-wrap gap-3">
-        <button type="button" class="btn-primary" <?php curie_booking_attrs( $id ); ?>>Book consultation</button>
+        <button type="button" class="btn-dark" <?php curie_booking_attrs( $id ); ?>>Book consultation</button>
         <a href="<?php echo esc_attr( curie_tel( $phone ) ); ?>" class="btn-secondary">Call the clinic</a>
       </div>
     </div>

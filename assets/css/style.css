@@ -588,7 +588,7 @@ h1, h2, h3, h4{
   font-weight: 400;
   text-transform: uppercase;
   --tw-text-opacity: 1;
-  color: rgb(47 92 70 / var(--tw-text-opacity, 1));
+  color: rgb(135 195 158 / var(--tw-text-opacity, 1));
   letter-spacing: 0.08em;
   line-height: 1.3;
 }
@@ -624,6 +624,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* Spring green revision (Paper, 21 Dec): primary actions are Curie Green with white text */
+
 .btn-primary{
   display: inline-flex;
   height: 46px;
@@ -632,7 +634,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   gap: 0.5rem;
   border-radius: 9999px;
   --tw-bg-opacity: 1;
-  background-color: rgb(47 92 70 / var(--tw-bg-opacity, 1));
+  background-color: rgb(135 195 158 / var(--tw-bg-opacity, 1));
   padding-left: 1.5rem;
   padding-right: 1.5rem;
   font-size: 15px;
@@ -641,9 +643,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   letter-spacing: 0.05em;
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
-  --tw-shadow: 0 1px 2px rgba(31, 42, 40, 0.06), 0 12px 32px -12px rgba(76, 156, 104, 0.18);
-  --tw-shadow-colored: 0 1px 2px var(--tw-shadow-color), 0 12px 32px -12px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
   transition-property: transform;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 200ms;
@@ -654,10 +653,51 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   --tw-translate-y: -0.125rem;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
   --tw-bg-opacity: 1;
-  background-color: rgb(23 51 37 / var(--tw-bg-opacity, 1));
+  background-color: rgb(89 135 113 / var(--tw-bg-opacity, 1));
 }
 
 .btn-primary:active{
+  --tw-translate-y: 0px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.btn-primary {
+  box-shadow: 0 2px 6px -1px rgba(23, 51, 37, 0.18), 0 10px 22px -10px rgba(47, 92, 70, 0.45);
+}
+
+/* Black pill (Paper: Get direction, Book consultation) */
+
+.btn-dark{
+  display: inline-flex;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+.btn-dark:hover{
+  --tw-translate-y: -0.125rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  --tw-bg-opacity: 1;
+  background-color: rgb(23 51 37 / var(--tw-bg-opacity, 1));
+}
+
+.btn-dark:active{
   --tw-translate-y: 0px;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
@@ -716,7 +756,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   line-height: 42px;
   letter-spacing: 0.08em;
   --tw-text-opacity: 1;
-  color: rgb(47 92 70 / var(--tw-text-opacity, 1));
+  color: rgb(135 195 158 / var(--tw-text-opacity, 1));
 }
 
 .body-copy{
@@ -728,10 +768,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   color: rgb(78 78 78 / var(--tw-text-opacity, 1));
 }
 
-/* Full-bleed page hero (Curie Singapore approach): photo + forest overlay + centred title */
+/* Full-bleed page hero (Paper, Spring green revision 21 Dec): photo with a dark-moss multiply
+     blend (#173325 at 40%) and a white centred title */
 
 .page-hero{
   position: relative;
+  isolation: isolate;
   display: flex;
   height: 340px;
   align-items: center;
@@ -758,22 +800,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   content: "";
   position: absolute;
   inset: 0;
-  /* White faded wash (Paper page B): light at the top, near-solid white where the hero meets the page */
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.5) 55%, rgba(255, 255, 255, 0.97) 100%);
-}
-
-/* Doctors hero (Paper): clear at the top, fading to solid white at the bottom */
-
-/* Resource Centre hero (Paper, 24 Nov): the visible slice of Paper's box gradient, 21% to 87% white */
-
-.page-hero--fade-low::before {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.21) 0%, rgba(255, 255, 255, 0.87) 100%);
-}
-
-/* Contact hero (Paper, 24 Nov): visible slice of Paper's box gradient, 43% to 88% white */
-
-.page-hero--contact::before {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.43) 0%, rgba(255, 255, 255, 0.88) 100%);
+  background: rgba(23, 51, 37, 0.4);
+  mix-blend-mode: multiply;
 }
 
 /* Home hero intro: photo layer under the white wash and headline. Fades up from white while
@@ -808,15 +836,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   position: relative;
   text-align: center;
   font-size: 34px;
+  font-weight: 500;
   line-height: 44px;
   --tw-text-opacity: 1;
-  color: rgb(23 51 37 / var(--tw-text-opacity, 1));
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 @media (min-width: 640px){
   .page-hero h1{
     font-size: 48px;
-    line-height: 60px;
+    line-height: 56px;
   }
 }
 
@@ -1529,10 +1558,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   height: 300px;
 }
 
-.h-\[340px\]{
-  height: 340px;
-}
-
 .h-\[34px\]{
   height: 34px;
 }
@@ -1694,6 +1719,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   max-width: 1400px;
 }
 
+.max-w-\[420px\]{
+  max-width: 420px;
+}
+
 .max-w-\[640px\]{
   max-width: 640px;
 }
@@ -1716,6 +1745,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .max-w-\[900px\]{
   max-width: 900px;
+}
+
+.max-w-\[917px\]{
+  max-width: 917px;
 }
 
 .max-w-lg{
@@ -1744,11 +1777,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .-translate-y-full{
   --tw-translate-y: -100%;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-
-.-scale-x-100{
-  --tw-scale-x: -1;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
@@ -2007,6 +2035,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   border-radius: 20px !important;
 }
 
+.rounded{
+  border-radius: 0.25rem;
+}
+
 .rounded-2xl{
   border-radius: 1rem;
 }
@@ -2117,9 +2149,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   border-color: rgb(255 255 255 / 0.4);
 }
 
+.\!bg-forest{
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(47 92 70 / var(--tw-bg-opacity, 1)) !important;
+}
+
 .bg-\[\#F8ECDC\]{
   --tw-bg-opacity: 1;
   background-color: rgb(248 236 220 / var(--tw-bg-opacity, 1));
+}
+
+.bg-black{
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
 }
 
 .bg-cream-100{
@@ -2250,11 +2292,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   background-position: center;
 }
 
-.object-contain{
-  -o-object-fit: contain;
-     object-fit: contain;
-}
-
 .object-cover{
   -o-object-fit: cover;
      object-fit: cover;
@@ -2263,11 +2300,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .object-\[65\%_40\%\]{
   -o-object-position: 65% 40%;
      object-position: 65% 40%;
-}
-
-.object-bottom{
-  -o-object-position: bottom;
-     object-position: bottom;
 }
 
 .object-top{
@@ -2620,10 +2652,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   line-height: 2rem;
 }
 
-.leading-9{
-  line-height: 2.25rem;
-}
-
 .leading-\[21px\]{
   line-height: 21px;
 }
@@ -2688,6 +2716,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   letter-spacing: -0.01em;
 }
 
+.tracking-\[0\.01em\]{
+  letter-spacing: 0.01em;
+}
+
 .tracking-\[0\.02em\]{
   letter-spacing: 0.02em;
 }
@@ -2746,6 +2778,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .\!text-white{
   --tw-text-opacity: 1 !important;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
+}
+
+.text-\[\#87C39E\]{
+  --tw-text-opacity: 1;
+  color: rgb(135 195 158 / var(--tw-text-opacity, 1));
+}
+
+.text-black{
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
 
 .text-body{
@@ -2993,6 +3035,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.hover\:\!bg-moss:hover{
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(23 51 37 / var(--tw-bg-opacity, 1)) !important;
+}
+
 .hover\:bg-frost:hover{
   --tw-bg-opacity: 1;
   background-color: rgb(229 242 236 / var(--tw-bg-opacity, 1));
@@ -3211,11 +3258,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     font-size: 48px !important;
   }
 
-  .sm\:text-2xl{
-    font-size: 1.625rem;
-    line-height: 2.25rem;
-  }
-
   .sm\:text-3xl{
     font-size: 2.125rem;
     line-height: 2.625rem;
@@ -3231,8 +3273,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     line-height: 1;
   }
 
+  .sm\:text-\[20px\]{
+    font-size: 20px;
+  }
+
+  .sm\:text-\[22px\]{
+    font-size: 22px;
+  }
+
   .sm\:text-\[24px\]{
     font-size: 24px;
+  }
+
+  .sm\:text-\[26px\]{
+    font-size: 26px;
   }
 
   .sm\:text-\[32px\]{
@@ -3256,8 +3310,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     line-height: 2rem;
   }
 
+  .sm\:\!leading-\[56px\]{
+    line-height: 56px !important;
+  }
+
   .sm\:\!leading-\[60px\]{
     line-height: 60px !important;
+  }
+
+  .sm\:leading-8{
+    line-height: 2rem;
   }
 
   .sm\:leading-9{
@@ -3355,6 +3417,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     display: none;
   }
 
+  .lg\:aspect-auto{
+    aspect-ratio: auto;
+  }
+
   .lg\:\!h-\[640px\]{
     height: 640px !important;
   }
@@ -3379,12 +3445,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     min-height: calc(100vh - 6rem);
   }
 
-  .lg\:w-\[520px\]{
-    width: 520px;
+  .lg\:w-\[512px\]{
+    width: 512px;
   }
 
   .lg\:w-\[640px\]{
     width: 640px;
+  }
+
+  .lg\:max-w-none{
+    max-width: none;
   }
 
   .lg\:grid-cols-2{
@@ -3486,6 +3556,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .lg\:py-0{
     padding-top: 0px;
     padding-bottom: 0px;
+  }
+
+  .lg\:pb-14{
+    padding-bottom: 3.5rem;
   }
 
   .lg\:pb-20{

@@ -8,10 +8,10 @@ curie_set_meta( array(
 get_header();
 ?>
 <!-- Hero -->
-<!-- Photo: Curie Lounge Area (21 Nov photoshoot, Selected Photos), supplied 24 Nov. Intro: the photo fades up from white and settles from a slight zoom; the headline rises in after it (footer.html intro script). -->
+<!-- Photo: hands (Paper "Spring green" revision, 21 Dec) under the shared dark-moss multiply blend. Intro: the photo fades up and settles from a slight zoom; the headline rises in after it (footer.html intro script). -->
 <section class="page-hero home-hero overflow-hidden bg-white !h-[520px] lg:!h-[640px]">
-  <div class="home-hero__img" style="background-image: url('<?php echo CURIE_ASSETS; ?>/img/photoshoot/home-hero-lounge.jpg?v=2'); background-position: 50% 18%;" aria-hidden="true" data-intro-fade></div>
-  <h1 class="max-w-[900px] !text-[32px] !leading-[44px] sm:!text-[48px] sm:!leading-[60px]" data-intro>Cancer Doesn't Spell The End<br />Spring Will Come</h1>
+  <div class="home-hero__img" style="background-image: url('<?php echo CURIE_ASSETS; ?>/img/photoshoot/home-hero-hands.jpg'); background-position: 50% 50%;" aria-hidden="true" data-intro-fade></div>
+  <h1 class="max-w-[917px] !text-[32px] !leading-[44px] sm:!text-[48px] sm:!leading-[56px]" data-intro>Cancer Doesn't Spell The End<br />Spring Will Come</h1>
 </section>
 
 <!-- Who We Are -->
@@ -26,7 +26,7 @@ get_header();
     <figure class="flex w-full items-start gap-4 pt-4 sm:gap-7">
       <span class="w-8 shrink-0 text-[64px] font-medium leading-[56px] text-curie sm:w-12 sm:text-[96px] sm:leading-[80px]" aria-hidden="true">&ldquo;</span>
       <div class="flex flex-1 flex-col items-center gap-[18px]">
-        <blockquote class="text-lg leading-[33px] tracking-[0.04em] text-eucalyptus-text sm:text-xl sm:leading-9">Our mission at Curie Oncology is to advance cancer care to its best version. By integrating precision genomics, advanced clinical trials, and innovative therapeutics, we strive to deliver the full promise of modern science to every patient we serve.</blockquote>
+        <blockquote class="text-lg leading-[30px] tracking-[0.04em] text-[#87C39E] sm:text-[22px] sm:leading-8">Our mission at Curie Oncology is to advance cancer care to its best version. By integrating precision genomics, advanced clinical trials, and innovative therapeutics, we strive to deliver the full promise of modern science to every patient we serve.</blockquote>
         <figcaption class="text-[17px] font-medium tracking-body text-moss">Dr John Chia (Co-Founder)</figcaption>
       </div>
       <span class="w-8 shrink-0 self-end text-right text-[64px] font-medium leading-[56px] text-curie sm:w-12 sm:text-[96px] sm:leading-[80px]" aria-hidden="true">&rdquo;</span>
@@ -37,14 +37,12 @@ get_header();
 <!-- Our Mission -->
 <section class="grid grid-cols-1 lg:grid-cols-2">
   <div class="flex flex-col justify-center gap-7 bg-curie px-6 py-20 sm:px-12 lg:min-h-[640px] lg:pl-[max(1.5rem,calc((100vw-1144px)/2))] lg:pr-[100px]" data-reveal>
-    <h2 class="section-title !text-moss">Our Mission</h2>
+    <h2 class="section-title !text-moss text-center">Our Mission</h2>
     <p class="text-[19px] leading-[32px] tracking-body text-moss">In an era of medical and technological breakthroughs, we bring science to the clinic to cure cancer and restore health.</p>
     <p class="text-[19px] leading-[32px] tracking-body text-moss">Our philosophy: accurately diagnose, understand, and personalise care through precision medicine and molecular imaging. Using immunotherapy, chemotherapy, and targeted agents, we detect and treat cancer early to maximise every patient's chance of cure.</p>
   </div>
-  <!-- Temporary photo (client to supply final). Cropped to remove the sink; left edge fades into the Mission panel. -->
-  <div class="relative min-h-[360px] bg-cover bg-[center_30%] lg:min-h-[640px]" style="background-image: url('<?php echo CURIE_ASSETS; ?>/img/photoshoot/services-nurse-clipboard.jpg');" role="img" aria-label="A Curie Oncology nurse going through a clipboard with a patient">
-    <div class="absolute inset-0 bg-[linear-gradient(180deg,#86C39D_0%,rgba(134,195,157,0)_28%)] lg:bg-[linear-gradient(90deg,#86C39D_0%,rgba(134,195,157,0.45)_9%,rgba(134,195,157,0)_26%)]" aria-hidden="true"></div>
-  </div>
+  <!-- Temporary photo (client to supply final). Paper (21 Dec): hard edge against the Mission panel, no fade. -->
+  <div class="relative min-h-[360px] bg-cover bg-[center_30%] lg:min-h-[640px]" style="background-image: url('<?php echo CURIE_ASSETS; ?>/img/photoshoot/services-nurse-clipboard.jpg');" role="img" aria-label="A Curie Oncology nurse going through a clipboard with a patient"></div>
 </section>
 
 <!-- Our Values -->
@@ -101,7 +99,7 @@ get_header();
 
     <!-- Contact form (static markup — needs a form endpoint before launch) -->
     <div id="message-form" class="scroll-mt-28 rounded-[20px] bg-white px-6 pb-11 pt-10 shadow-card sm:px-11" data-reveal>
-      <h3 class="text-lg font-medium tracking-[0.1em]">Drop Us a Message</h3>
+      <h3 class="text-lg font-medium tracking-[0.1em] text-black sm:text-[20px]">Drop Us a Message</h3>
       <form class="mt-[26px] flex flex-col gap-[22px]" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" data-curie-form><?php curie_form_fields( 'message' ); ?>
         <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
           <div><label class="field-label" for="name">Your Name (required)</label><input id="name" name="name" required class="field h-14" placeholder="Full Name" /></div>

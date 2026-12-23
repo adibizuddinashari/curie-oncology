@@ -28,7 +28,7 @@ get_header();
       <h2 class="text-3xl text-white sm:text-4xl">Still Have Questions?</h2>
       <p class="mx-auto mt-4 max-w-md text-base leading-relaxed17 text-white/70">Our clinical team is here to talk through anything on this page in more detail.</p>
       <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="<?php echo esc_url( curie_url( 'contact' ) ); ?>#message-form" class="btn-primary normal-case">Speak to a Specialist</a>
+        <a href="<?php echo esc_url( curie_url( 'contact' ) ); ?>#message-form" class="btn-primary !bg-forest hover:!bg-moss normal-case">Speak to a Specialist</a>
       </div>
     </div>
   </div>
